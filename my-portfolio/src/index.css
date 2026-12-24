@@ -1,0 +1,67 @@
+
+:root {
+  --primary-color: #49366B;
+  --primary-dark: #302044;
+  --accent-color: #9B83C5;
+  --accent-light: #DCD0EF;
+
+  --background-color: #FAF9FC;
+  --surface-color: #FFFFFF;
+  --surface-alt: #F1EDF7;
+
+  --text-color: #292333;
+  --text-muted: #777083;
+  --border-color: #EAE6F0;
+
+  --container-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: calc(100% - 40px);
+  max-width: var(--container-width);
+  margin-inline: auto;
+}
+
+::selection {
+  background-color: var(--accent-light);
+  color: var(--primary-dark);
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: calc(100% - 80px);
+  }
+}

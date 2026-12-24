@@ -1,0 +1,83 @@
+.info-card {
+  position: relative;
+  min-height: 155px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--surface-color);
+  border: 1px solid rgba(155, 131, 197, 0.18);
+  border-radius: 16px;
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+
+.info-card::before {
+  content: '';
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  top: -65px;
+  right: -65px;
+  border-radius: 50%;
+  background: var(--accent-light);
+  opacity: 0.35;
+  transition: transform 0.4s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--accent-color);
+  box-shadow: 0 15px 35px rgba(73, 54, 107, 0.11);
+}
+
+.info-card:hover::before {
+  transform: scale(1.8);
+}
+
+.info-card-number {
+  position: relative;
+  color: var(--accent-color);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.info-card h3 {
+  position: relative;
+  max-width: 90%;
+  color: var(--primary-color);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+
+
+.info-card:hover .info-card-arrow {
+  transform: translate(4px, -4px);
+}
+
+@media (min-width: 768px) {
+  .info-card {
+    min-height: 175px;
+    padding: 26px 23px;
+  }
+
+  .info-card h3 {
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .info-card,
+  .info-card::before,
+  .info-card-arrow {
+    transition: none;
+  }
+}
